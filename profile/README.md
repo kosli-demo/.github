@@ -1,7 +1,7 @@
 # kosli-demo
 
 A simulated financial services organisation used to demonstrate
-[Kosli](https://www.kosli.com).
+[Kosli](https://app.kosli.com/kosli-demo/environments/staging/snapshots/).
 
 ## What is this?
 
